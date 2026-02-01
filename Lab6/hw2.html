@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hồ sơ cá nhân</title>
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            gap: 40px;
+            padding: 30px;
+        }
+        .form, .profile {
+            width: 300px;
+        }
+        input, button {
+            width: 100%;
+            margin: 6px 0;
+            padding: 8px;
+        }
+        img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<!-- FORM -->
+<div class="form">
+    <h2>Tạo / cập nhật hồ sơ</h2>
+    <input id="name" placeholder="Họ tên">
+    <input id="email" placeholder="Email">
+    <input id="phone" placeholder="Số điện thoại">
+    <input id="address" placeholder="Địa chỉ">
+    <input id="avatar" placeholder="URL ảnh đại diện">
+    <button onclick="saveProfile()">Lưu hồ sơ</button>
+</div>
+
+<!-- HIỂN THỊ -->
+<div class="profile">
+    <h2>Hồ sơ cá nhân</h2>
+    <img id="showAvatar">
+    <p><b>Tên:</b> <span id="showName"></span></p>
+    <p><b>Email:</b> <span id="showEmail"></span></p>
+    <p><b>SĐT:</b> <span id="showPhone"></span></p>
+    <p><b>Địa chỉ:</b> <span id="showAddress"></span></p>
+</div>
+
+<script src="hw2.js"></script>
+</body>
+</html>

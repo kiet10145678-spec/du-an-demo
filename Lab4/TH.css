@@ -1,0 +1,25 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aliceblue;
+
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.btn-minus, .btn-plus{
+    background-color: red;
+    color: white;
+}
+
+.btn-plus{
+    background-color: blue;
+    color: white;
+}
